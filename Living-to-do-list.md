@@ -9,7 +9,7 @@ The application is now running on both http and https!
 Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
 - Increase size of images within the IAT
 - Add a sound-button with a linked audio file to each page with text
-  * _Done_: Update of images and video (and how do I put everything in the database? - script.py)
+  * _Done for now_: Update of images and video (and how do I put everything in the database? - script.py)
   * _Done_: Add counterbalanced IAT's
 - _Working on_: Previous programming experience: two MultipleChoiceSpecial questions should be added before the video plays
   * _Done_: Remove the open question from json file 'wat doet een programmeur'
