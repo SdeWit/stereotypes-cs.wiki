@@ -12,8 +12,8 @@ Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
   * _Done_: Update of images and video (and how do I put everything in the database? - script.py)
   * _Done_: Add counterbalanced IAT's
 - Previous programming experience: two MultipleChoiceSpecial questions should be added before the video plays
-- Remove the open question 'wat doet een programmeur'
-- Change the lieert scale from 7-point to 5-point including new labels (which differ per question)
+  * _Done_: Remove the open question from json file 'wat doet een programmeur'
+- Change the likert scale from 7-point to 5-point including new labels (which differ per question)
 - Change the demographic question ('achtergrond') to two side-by-side questions about the background of the parents
 
 # Demonstration
