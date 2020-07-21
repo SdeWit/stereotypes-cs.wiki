@@ -9,7 +9,7 @@ The application is now running on both http and https!
 Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
 - Increase size of images within the IAT
 - Add a sound-button with a linked audio file to each page with text
-- Update of images and video (and how do I put everything in the database?)
+  * _Done_: Update of images and video (and how do I put everything in the database? - server.py)
 - Add counterbalanced IAT's
 - Previous programming experience: two MultipleChoiceSpecial questions should be added before the video plays
 - Remove the open question 'wat doet een programmeur'
@@ -19,7 +19,8 @@ Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
 # Demonstration
 Heroku: [onderzoek-demo.herokuapp.com](https://onderzoek-demo.herokuapp.com)
 
-I would like to have a demonstration IAT with fruit and vegetables (fruit en groente), this application does not need to store anything and the same eight images can be repeated over and over again. The application should look the same as the IAT questions in the data-collection app. I tried some stuff in data-demo, but everything can be overwritten
+I would like to have a demonstration IAT with fruit and vegetables (fruit en groente), this application does not need to store anything and the same eight images can be repeated over and over again. The application should look the same as the IAT questions in the data-collection app. I tried some stuff in data-demo, but everything can be overwritten.
+- I did create a demo.json and added fruit/vegetable to api/script.py
 
 # Participate from home/on own device
 Heroku: [onderzoek.herokuapp.com](https://onderzoek.herokuapp.com)
