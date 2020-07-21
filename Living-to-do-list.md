@@ -20,7 +20,7 @@ Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
 Heroku: [onderzoek-demo.herokuapp.com](https://onderzoek-demo.herokuapp.com)
 
 I would like to have a demonstration IAT with fruit and vegetables (fruit en groente), this application does not need to store anything and the same eight images can be repeated over and over again. The application should look the same as the IAT questions in the data-collection app. I tried some stuff in data-demo, but everything can be overwritten.
-- I did create a demo.json and added fruit/vegetable to api/script.py
+- I did create a demo.json and added fruit/vegetable to api/script.py with some placeholder images.
 
 # Participate from home/on own device
 Heroku: [onderzoek.herokuapp.com](https://onderzoek.herokuapp.com)
