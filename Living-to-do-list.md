@@ -10,7 +10,7 @@ Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
 - Increase size of images within the IAT
 - Add a sound-button with a linked audio file to each page with text
   * _Done_: Update of images and video (and how do I put everything in the database? - server.py)
-- Add counterbalanced IAT's
+  * _Done_: Add counterbalanced IAT's
 - Previous programming experience: two MultipleChoiceSpecial questions should be added before the video plays
 - Remove the open question 'wat doet een programmeur'
 - Change the lieert scale from 7-point to 5-point including new labels (which differ per question)
