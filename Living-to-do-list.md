@@ -2,9 +2,6 @@ Welcome to the living to do list! Since we are not allowed to use issues in a fo
 
 # Deployment
 The application is now running on both http and https! 
-
-`In the original server application there is a JWT secret key as well as a 'normal' secret key. Are these requirement? And if so should I use the same or a new secret key?`
-
 # Data-collection
 Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
 - Increase size of images within the IAT
