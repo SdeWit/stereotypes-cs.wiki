@@ -4,6 +4,7 @@ Welcome to the living to do list! Since we are not allowed to use issues in a fo
 The application is now running on both http and https! 
 # Data-collection
 Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
+
   * _Done_: Increase size of images within the IAT (from 300 to 400)
 - Add a sound-button with a linked audio file to each page with text
   * _Done for now_: Update of images and video (and how do I put everything in the database? - script.py)
@@ -11,7 +12,7 @@ Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
 - _Working on_: Previous programming experience: two MultipleChoiceSpecial questions should be added before the video plays
   * _Done_: Remove the open question from json file 'wat doet een programmeur'
 - _Working on_: Change the likert scale from 7-point to 5-point including new labels (which differ per question)
-- Change the demographic question ('achtergrond') to two side-by-side questions about the background of the parents
+- Change the demographic question ('achtergrond') to background of the parents
 
 # Demonstration
 Heroku: [onderzoek-demo.herokuapp.com](https://onderzoek-demo.herokuapp.com)
