@@ -13,6 +13,7 @@ Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
   * _Done_: Remove the open question from json file 'wat doet een programmeur'
 - _Working on_: Change the likert scale from 7-point to 5-point including new labels (which differ per question)
 - Change the demographic question ('achtergrond') to background of the parents
+- Add colors for e and I (when stickers are made)
 
 # Demonstration
 Heroku: [onderzoek-demo.herokuapp.com](https://onderzoek-demo.herokuapp.com)
