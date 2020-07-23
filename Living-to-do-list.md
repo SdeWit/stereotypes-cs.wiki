@@ -4,7 +4,7 @@ Welcome to the living to do list! Since we are not allowed to use issues in a fo
 The application is now running on both http and https! 
 # Data-collection
 Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
-- Increase size of images within the IAT
+  * _Done_: Increase size of images within the IAT (from 300 to 400)
 - Add a sound-button with a linked audio file to each page with text
   * _Done for now_: Update of images and video (and how do I put everything in the database? - script.py)
   * _Done_: Add counterbalanced IAT's
