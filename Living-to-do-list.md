@@ -9,10 +9,10 @@ Heroku: [onderzoek-nemo.herokuapp.com](https://onderzoek-nemo.herokuapp.com)
 - Add a sound-button with a linked audio file to each page with text
   * _Done for now_: Update of images and video (and how do I put everything in the database? - script.py)
   * _Done_: Add counterbalanced IAT's
-- _Working on_: Previous programming experience: two MultipleChoiceSpecial questions should be added before the video plays
+  * _Done_: Previous programming experience: two MultipleChoiceSpecial questions should be added before the video plays
   * _Done_: Remove the open question from json file 'wat doet een programmeur'
 - _Working on_: Change the likert scale from 7-point to 5-point including new labels (which differ per question)
-- Change the demographic question ('achtergrond') to background of the parents
+  * _Done_: Change the demographic question ('achtergrond') to background of the parents
 - Add colors for e and I (when stickers are made)
 
 # Demonstration
